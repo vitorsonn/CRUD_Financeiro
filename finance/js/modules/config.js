@@ -1,0 +1,3 @@
+//configuração do Supa
+export const SUPABASE_URL = "https://hlkquyfrgyhjcbemwgab.supabase.co"
+export const API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhsa3F1eWZyZ3loamNiZW13Z2FiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk4MTEyMDgsImV4cCI6MjA3NTM4NzIwOH0.5-WnSuFKzQs7zFgMRZY15uPB0fw-t5KtsjrT3nSrb-k"

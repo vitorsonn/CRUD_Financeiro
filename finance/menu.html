@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - SupabaseFinance</title>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+
+</head>
+
+<body class="bg-green-100 h-screen flex flex-col">
+
+    <header class="bg-green-600 text-white p-4  flex items-center justify-between">
+        <img src="images/logo.png" class="h-16">
+        <h1 class="text-x1 font-bold">SupabaseFinance</h1>
+        <div class="flex items-center">
+            <a href="lancamentos.html" class="mr-4 flex items-center"><span class="material-symbols-outlined mr-2">
+                send
+                </span>Lançamentos</a>
+                <a href="categorias.html" class="mr-4 flex items-center"
+                ><span class="material-symbols-outlined mr-2"> category </span
+                >Categorias</a
+              >
+            <button id="btnLogout" class="bg-red-500 px-3 py-1 rounded">Logout</button>
+        </div>
+    </header>
+    <main class="flex flex-col items-center justify-center">
+        <img src="images/money-logo-nobg.png" alt="" class="h-100">
+        <p class="text-x1 text-green-900">Seja bem vindo ao sistema financeiro SupabaseFinance</p>
+    </main>
+</body>
+<script src="js/mainMenu.js" type="module"></script>
+
+</html>
